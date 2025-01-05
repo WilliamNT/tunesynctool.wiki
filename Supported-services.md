@@ -2,7 +2,7 @@
 > This page has instructions for obtaining the necessary configuration values for each streaming service supported by Navify. It does not include instructions about setting environmental variables or creating Python objects. To learn more about the configuration options supported by Navify, head over to the [Configuration](Configuration) page.
 
 # Spotify
-How to obtain the necessary configuration values.
+For our Spotify support, we use the [spotipy](https://github.com/spotipy-dev/spotipy) package.
  
 1. Create a Spotify developer application [here](https://developer.spotify.com/dashboard).
 2. Go to its settings. Copy the Client ID and Client Secret.
