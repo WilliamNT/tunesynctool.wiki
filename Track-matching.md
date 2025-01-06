@@ -1,6 +1,9 @@
 # What is track matching?
 Navify's track matching algorithm uses online services and built-in methods to match tracks (songs) with each other. To use track matching, import the `TrackMatcher` class from the `navify` package. **It essentially allows you to find the same song on a different streaming service.**
 
+> [!IMPORTANT]
+> If the song you try to match (find) isn't available on the target streaming service, the matching algorithm will return `None`. It also does this if it doesn't find a close enough match. So, for example if your goal is to copy a Spotify playlist to something locally hosted like Navidrome and the matcher returns `None` for a track, it could either mean that you haven't added the song to your local library or if you are absolutely sure that you have, you haven't properly tagged it. It is out of the scope of this project to download missing tracks or keep track of them. You can write a script that attempts to match your tracks and lists the misses though.
+
 # Use cases
 - Track matching was originally implemented because I wanted to syncronize my playlists between my Spotify account and my locally hosted Navidrome instance.
 - You could write a script to move your library from one service to another.
