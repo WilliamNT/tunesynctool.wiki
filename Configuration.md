@@ -14,3 +14,6 @@
 |`SUBSONIC_PASSWORD`|Required|`None`|Password to authenticate with your Subsonic compatible service|
 |`DEEZER_ARL`|Optional|`None`|ARL token to authenticate with your Deezer account|
 |`YOUTUBE_REQUEST_HEADERS`|Optional|`None`|Raw request headers from an authenticated request sent by your browser to music.youtube.com|
+
+> [!TIP]
+> The [Supported services page](Supported-services) has instructions to obtain the values listed here.
