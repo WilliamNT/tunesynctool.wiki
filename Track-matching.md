@@ -65,9 +65,11 @@ example_track = Track(
 Now we can finally use the matching algorithm. We have to call the `find_match(self, track: Track) -> Optional[Track]` method to do so. You can call it like this:
 
 ```python
-matcher.find_match(
+found_match = matcher.find_match(
     track=example_track
 )
+
+print(found_match)
 ```
 
 It will either return a `Track` object that has metadata from the target streaming service or `None` if it didn't find a close enough match.
