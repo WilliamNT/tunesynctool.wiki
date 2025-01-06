@@ -27,4 +27,6 @@ Authentication options:
 - `--deezer-arl`
 - `--youtube-request-headers`
 
+Obviously you only have to use the options that are relevant to your command. You don't have to supply all of them all the time, just the ones you actually need.
+
 Check the [Configuration](Configuration) page for more details about these values.
