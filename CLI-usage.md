@@ -1,5 +1,8 @@
 You can use Navify from the CLI. This is especially useful if you don't want to work with Python or have other special needs.
 
+> [!WARNING]  
+> Consider the CLI part of the project experimental. I'm still figuring things out. Thank you for your patience.
+
 # Commands
 
 ## Help
