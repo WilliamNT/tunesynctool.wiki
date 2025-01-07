@@ -1,12 +1,12 @@
 # Installation
 
-To use Navify in your projects, you have to first install it via PIP. To do so, use `pip install navify` or add `navify` to your requirements.txt file.
+To use tunesynctool in your projects, you have to first install it via PIP. To do so, use `pip install tunesynctool` or add `tunesynctool` to your requirements.txt file.
 
 # Overview
 
-Navify provides abstractions for various music streaming services. It defines a set of functions that can be used with all implemented services. These are called drivers internally. You use drivers to fetch data and send requests to services. Drivers always return a `Track` or `Playlist` object depending on the method called. Please note that not all streaming services return the same amount of data. Spotify for example returns a lot of data, while YouTube barely does. Navify does not populate missing fields, so that's why depending on the service, the returned objects may have more or less fields with actual values than others.
+Tunesynctool provides abstractions for various music streaming services. It defines a set of functions that can be used with all implemented services. These are called drivers internally. You use drivers to fetch data and send requests to services. Drivers always return a `Track` or `Playlist` object depending on the method called. Please note that not all streaming services return the same amount of data. Spotify for example returns a lot of data, while YouTube barely does. Tunesynctool does not populate missing fields, so that's why depending on the service, the returned objects may have more or less fields with actual values than others.
 
-You can import all classes from the `navify` package.
+You can import all classes from the `tunesynctool` package.
 
 You can currently import these drivers:
 - `DeezerDriver`
@@ -25,7 +25,7 @@ And this feature class:
 When instantiating a new driver object, you have to provide a `Configuration` object.
 
 ```python
-from navify import SubsonicDriver, Configuration
+from tunesynctool import SubsonicDriver, Configuration
 
 my_config = Configuration(...)
 # my_config = Configuration.from_env()
