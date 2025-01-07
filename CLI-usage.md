@@ -8,25 +8,46 @@ You can use tunesynctool from the CLI. This is especially useful if you don't wa
 ## Help
 Use `tunesynctool --help` to list all commands. You can also use `tunesynctool commandname --help` to get help for individual commands.
 
+## Authentication (configuration)
+To provide authentication and other configuration options to the CLI tool, you must pass any of the options listed on the [Configuration](Configuration) page before the command name. See the example for further clarification.
+
+```sh
+tunesynctool <CLI TOOL CONFIGURATION OPTIONS> <COMMAND NAME> <COMMAND OPTIONS>
+```
+
+You only need to use relevant options for your command. You don’t have to supply all of them; just the ones you need.
+
 ## Transfer (mirror) playlist
-`tunesynctool transfer --from servicename --to servicename PLAYLIST_ID`.  
+```sh
+tunesynctool transfer --from <SERVICE NAME> --to <SERVICE NAME> <PLAYLIST ID> <OTHER OPTIONS>
+```
+
 Playlist ID refers to the ID of the playlist you want to transfer over to the target service.  
 
-Example: `tunesynctool --spotify-client-id <CLIENT_ID> --spotify-client-secret <CLIENT_SECRET> --subsonic-base-url http://localhost --subsonic-port 4533 --subsonic-username <USERNAME> --subsonic-password <PASSWORD> transfer --from spotify --to subsonic <PLAYLIST_ID>`.
+Example:
 
-You can also append the `--preview` flag to the end to check the success rate of matching without actually creating a new playlist on the target service.
+```sh
+tunesynctool --spotify-client-id <CLIENT_ID> --spotify-client-secret <CLIENT_SECRET> --subsonic-base-url http://localhost --subsonic-port 4533 --subsonic-username <USERNAME> --subsonic-password <PASSWORD> transfer --from spotify --to subsonic <PLAYLIST_ID>
+```
 
-Authentication options:
-- `--spotify-client-id`
-- `--spotify-client-secret`
-- `--spotify-redirect-uri`
-- `--subsonic-base-url`
-- `--subsonic-port`
-- `--subsonic-username`
-- `--subsonic-password`
-- `--deezer-arl`
-- `--youtube-request-headers`
+**Optional flags:**
+- `--preview` flag: to check the matching success rate without actually creating a new playlist
 
-Obviously you only have to use the options that are relevant to your command. You don't have to supply all of them all the time, just the ones you actually need.
+## Sync playlists (add missing songs)
 
-Check the [Configuration](Configuration) page for more details about these values.
+```sh
+tunesynctool sync --from <SERVICE NAME> --to <SERVICE NAME> --from-playlist <PLAYLIST ID> --to-playlist <PLAYLIST ID> <OTHER OPTIONS>
+```
+
+To use this command, you’ll need to provide a source service and playlist ID, as well as a target service and playlist ID.
+
+Example:
+
+```sh
+tunesynctool sync --from deezer --to spotify --from-playlist <DEEZER PLAYLIST ID> --to-playlist <SPOTIFY PLAYLIST ID> --misses
+```
+
+**Optional flags:**
+- `--preview` flag: to check the matching success rate without actually updating the target playlist
+- `—-diff` flag: to list the tracks that are present in the source playlist but absent from the target playlist.
+- `—-misses` flag: similar to the `—-diff` flag (both can be used simultaneously), but only displays the ones that could not be identified on the target streaming service
