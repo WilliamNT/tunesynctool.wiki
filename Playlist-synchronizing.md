@@ -3,7 +3,8 @@ Tunesynctool supports automatically adding missing tracks to a playlist. All you
 This page explains how synchronizing works internally and how you can use it in your projects.
 
 > [!NOTE]
-> If you're looking for the CLI usage guide, check [CLI usage](CLI-usage).
+> - If you're looking for the CLI usage guide, check [CLI usage](CLI-usage).
+> - Currently, tunesynctool lacks a continuous-automatically syncing tool. However, a Dockerized solution for this purpose is in the works and will be released soon.
 
 Internally, the sync utility employs the track matching algorithm of tunesynctool to synchronize tracks from your source playlist with tracks on the target service. Upon successful synchronization, the target playlist is updated with the identified songs.
 
