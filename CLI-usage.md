@@ -1,4 +1,4 @@
-You can use Navify from the CLI. This is especially useful if you don't want to work with Python or have other special needs.
+You can use tunesynctool from the CLI. This is especially useful if you don't want to work with Python or have other special needs.
 
 > [!WARNING]  
 > Consider the CLI part of the project experimental. I'm still figuring things out. Thank you for your patience.
@@ -6,13 +6,13 @@ You can use Navify from the CLI. This is especially useful if you don't want to 
 # Commands
 
 ## Help
-Use `navify --help` to list all commands. You can also use `navify commandname --help` to get help for individual commands.
+Use `tunesynctool --help` to list all commands. You can also use `tunesynctool commandname --help` to get help for individual commands.
 
 ## Transfer (mirror) playlist
-`navify transfer --from servicename --to servicename PLAYLIST_ID`.  
+`tunesynctool transfer --from servicename --to servicename PLAYLIST_ID`.  
 Playlist ID refers to the ID of the playlist you want to transfer over to the target service.  
 
-Example: `navify --spotify-client-id <CLIENT_ID> --spotify-client-secret <CLIENT_SECRET> --subsonic-base-url http://localhost --subsonic-port 4533 --subsonic-username <USERNAME> --subsonic-password <PASSWORD> transfer --from spotify --to subsonic <PLAYLIST_ID>`.
+Example: `tunesynctool --spotify-client-id <CLIENT_ID> --spotify-client-secret <CLIENT_SECRET> --subsonic-base-url http://localhost --subsonic-port 4533 --subsonic-username <USERNAME> --subsonic-password <PASSWORD> transfer --from spotify --to subsonic <PLAYLIST_ID>`.
 
 You can also append the `--preview` flag to the end to check the success rate of matching without actually creating a new playlist on the target service.
 
