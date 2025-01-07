@@ -1,5 +1,5 @@
 > [!TIP]
-> Navify uses the `python-dotenv` package under the hood to automatically load environmental values into its configuration. You can refer to that package's [documentation](https://saurabh-kumar.com/python-dotenv/) to understand where and how it looks for environmental values. Don't forget to call `config = Configuration.from_env()` to get a ready to use config object. Alternatively, you may instantiate a new `Configuration` object and set your parameters via the constructor.
+> tunesynctool uses the `python-dotenv` package under the hood to automatically load environmental values into its configuration. You can refer to that package's [documentation](https://saurabh-kumar.com/python-dotenv/) to understand where and how it looks for environmental values. Don't forget to call `config = Configuration.from_env()` to get a ready to use config object. Alternatively, you may instantiate a new `Configuration` object and set your parameters via the constructor.
 
 **How to read the table below:** if a value is marked as optional and the default value associated with it isn't `None`, the default value will be used as a fallback if the environmental variable isn't provided. Also, there's no need to set all the values. Only set the values for the services that you actually want to interact with.
 
