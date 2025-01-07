@@ -1,6 +1,3 @@
-> [!TIP]
-> tunesynctool uses the `python-dotenv` package under the hood to automatically load environmental values into its configuration. You can refer to that package's [documentation](https://saurabh-kumar.com/python-dotenv/) to understand where and how it looks for environmental values. Don't forget to call `config = Configuration.from_env()` to get a ready to use config object. Alternatively, you may instantiate a new `Configuration` object and set your parameters via the constructor.
-
 **How to read the table below:** if a value is marked as optional and the default value associated with it isn't `None`, the default value will be used as a fallback if the environmental variable isn't provided. Also, there's no need to set all the values. Only set the values for the services that you actually want to interact with.
 
 |CLI option name|Env. var. name|Default value|Description|
@@ -17,3 +14,25 @@
 
 > [!TIP]
 > The [Supported services page](Supported-services) has instructions to obtain the values listed here.
+
+# Using the `Configuration` class
+You can import the `Configuration` class from the `tunesynctool` package as usual.
+
+```python
+from tunesynctool import Configuration
+```
+
+You have the option to programmatically initialize a new `Configuration` object through its constructor or by loading options from environmental variables.
+
+> [!NOTE]
+> It's good to know that `Configuration` is frozen after initialization, meaning you can't mutate configuration options after the object has been created.
+
+## `from_env(cls) -> Configuration`
+
+The `from_env()` method, a factory method, eliminates the need to initialize a `Configuration` object before its usage. As its name suggests, it constructs a configuration object by retrieving values set within the environment.
+
+> [!TIP]
+> Tunesynctool utilizes the `python-dotenv` package under the hood for automatically loading environmental variables into its configuration. For further details on how this package locates and retrieves environmental values, please refer to its documentation at: https://saurabh-kumar.com/python-dotenv/.
+
+## Validation
+The validation of configuration values is not performed by the `Configuration` class, but rather delegated to the specific modules that utilize the configuration values pertinent to their functions. Consequently, in the context of streaming service drivers, each service driver is responsible for validating the configuration relevant to it during the initialization phase.
