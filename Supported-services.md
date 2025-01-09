@@ -4,6 +4,9 @@
 > [!CAUTION]
 > None of the services listed endorse or support tunesynctool in any way, shape, or form. Tunesynctool also doesn't implement any safe guards to avoid account bans or restrictions (not even rate limits). **It's your responsibility to use tunesynctool in a responsible and safe manner!**
 
+> [!IMPORTANT]
+> For your information, due to technical limitations, tunesynctool doesn't currently support same service operations between different accounts for all services. There's nothing preventing you from trying, however due to the way some services are implemented, you might run into unexpected issues. For transparency's sake, if a service is known to have this inconvenience, it is mentioned in it's description below.
+
 ---
 
 # Spotify
@@ -20,6 +23,10 @@ For our Spotify support, we use the [spotipy](https://github.com/spotipy-dev/spo
 That's it! You created a Spotify application. This will let tunesynctool connect to your Spotify account.
 
 **Don't forget to set these values as environmental variables either via your terminal (command prompt) or a `.env` file.**
+
+> [!NOTE]
+> - Operations between 2 Spotify accounts aren't currently supported because of the way tunesynctool has to request access to user data.
+> - For Spotify authentication to work, a web browser will have to be opened by tunesynctool so you can give it access to your user data on the Spotify website. In environments where a classic browser (Chromium, Firefox, Safari) isn't an option, you may try setting your default browser to something like [Lynx](https://lynx.invisible-island.net/).
 
 ---
 
