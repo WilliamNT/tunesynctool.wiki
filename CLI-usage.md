@@ -1,7 +1,8 @@
 You can use tunesynctool from the CLI. This is especially useful if you don't want to work with Python or have other special needs.
 
 > [!WARNING]  
-> Consider the CLI part of the project experimental. I'm still figuring things out. Thank you for your patience. Certain features of the Python package may be unavailable or implemented slightly differently.
+> - Consider the CLI part of the project experimental. I'm still figuring things out. Thank you for your patience. Certain features of the Python package may be unavailable or implemented slightly differently.
+> - Unlike when using the Python package directly, the CLI doesn't support operations between different accounts on the same service. This will be addressed down the road, but for now please use the Python package.
 
 # Commands
 
