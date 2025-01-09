@@ -1,7 +1,7 @@
 You can use tunesynctool from the CLI. This is especially useful if you don't want to work with Python or have other special needs.
 
 > [!WARNING]  
-> Consider the CLI part of the project experimental. I'm still figuring things out. Thank you for your patience.
+> Consider the CLI part of the project experimental. I'm still figuring things out. Thank you for your patience. Certain features of the Python package may be unavailable or implemented slightly differently.
 
 # Commands
 
