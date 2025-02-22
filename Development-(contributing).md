@@ -3,6 +3,8 @@ Feel free to contribute to tunesynctool. Always test your code thoroughly manual
 # Credit
 Contributors will be credited on this page.
 
+- @Kyrluckechuck
+
 ---
 
 # Bug fixes and other small changes
