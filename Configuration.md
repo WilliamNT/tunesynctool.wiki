@@ -9,6 +9,7 @@
 |`--subsonic-port`|`SUBSONIC_PORT`|`4533`|Port of your Subsonic compatible API|
 |`--subsonic-username`|`SUBSONIC_USERNAME`|`None`|Username to authenticate with your Subsonic compatible service|
 |`--subsonic-password`|`SUBSONIC_PASSWORD`|`None`|Password to authenticate with your Subsonic compatible service|
+|`--subsonic-legacy-auth`|`SUBSONIC_LEGACY_AUTH`|`False`|Whether to enable legacy authentication for the Subsonic server.|
 |`--deezer-arl`|`DEEZER_ARL`|`None`|ARL token to authenticate with your Deezer account|
 |`--youtube-request-headers`|`YOUTUBE_REQUEST_HEADERS`|`None`|Raw request headers from an authenticated request sent by your browser to music.youtube.com|
 
