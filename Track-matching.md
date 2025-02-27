@@ -15,6 +15,8 @@ The tool attempts to guess correct ways to search and pull songs from your targe
 
 ## How accurate is matching?
 Based on my testing, it seems to be pretty accurate. If you face any accuracy issues please open an issue so I can improve it.
+  
+In some cases the algorithm might become inaccurate if not enough data is available for track comparison. The more data available, the more confidently we can determine whether 2 tracks are the same or not. Different variations of the same song can lead to false positives. By variants we commonly refer to, but not only the following: remasters, re-releases, remixes, radio or fan edits and re-uploads. In some rare cases people upload unlicensed versions as podcasts, so you might want for look out for that as well.
 
 ## What is required for matching to work?
 The tool works only with properly tagged songs. The following are taken into account when the tool looks for matches:
