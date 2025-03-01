@@ -64,3 +64,6 @@ Fetches metadata of the track associated with the provided ID.
 Uses the search functionality of the streaming service and returns a list of tracks if results are found. If none are found, an empty list is returned. This is the only method that also fetches extra information to populate the returned `Track`s because it is used by the `TrackMatcher` feature too.
 
 By default, the limit is set to 10, but you can provide a higher value as long as the service API doesn't reject it.
+
+### `get_track_by_isrc(self, isrc: str) -> Track`
+Retrieves a track by its International Standard Recording Code (ISRC). However, not all drivers support this method, as not all streaming services provide a direct method to query tracks by their ISRC codes.
