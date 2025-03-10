@@ -6,6 +6,9 @@ You can use tunesynctool from the CLI. This is especially useful if you don't wa
 
 # Commands
 
+> [!TIP]
+> Too lazy to type your own commands? [Click here](https://tunesynctool-builder.skiby.net/) to generate commands automatically. This website is from the author of tunesynctool.
+
 ## Help
 Use `tunesynctool --help` to list all commands. You can also use `tunesynctool commandname --help` to get help for individual commands.
 
