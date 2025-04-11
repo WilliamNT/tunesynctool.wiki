@@ -7,4 +7,4 @@ Should you face any issues, even if they are likely caused by a user error, feel
 *The project was originally called "Navify" but it was brought to my attention that a company already has that name, so to avoid legal issues I renamed the project.
 
 > [!NOTE]  
-> - The documentation contains information related to the upcomming selfhostable application. They are added so the documentation is up to date, but for now you can ignore them.
+> The documentation contains information related to the upcomming selfhostable application. They are added so the documentation is up to date, but for now you can ignore them.
