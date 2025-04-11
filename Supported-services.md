@@ -1,5 +1,6 @@
 > [!NOTE]  
-> This page has instructions for obtaining the necessary configuration values for each streaming service supported by tunesynctool. It does not include instructions about setting environmental variables or creating Python objects. To learn more about the configuration options supported by tunesynctool, head over to the [Configuration](Configuration) page.
+> - This page has instructions for obtaining the necessary configuration values for each streaming service supported by tunesynctool. It does not include instructions about setting environmental variables or creating Python objects. To learn more about the configuration options supported by tunesynctool, head over to the [Configuration](Configuration) page.
+> - The upcomming webui will make setting up various streaming service accounts significantly easier once set up correctly ;).
 
 > [!CAUTION]
 > None of the services listed endorse or support tunesynctool in any way, shape, or form. Tunesynctool also doesn't implement any safe guards to avoid account bans or restrictions (not even rate limits). **It's your responsibility to use tunesynctool in a responsible and safe manner!**
