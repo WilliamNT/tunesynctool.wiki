@@ -19,7 +19,7 @@ For our Spotify support, we use the [spotipy](https://github.com/spotipy-dev/spo
  
 1. Create a Spotify developer application [here](https://developer.spotify.com/dashboard).
 2. Go to its settings. Copy the Client ID and Client Secret.
-3. Add `http://localhost:8888/callback` as a Redirect URI. Just copy and paste this URL without making any changes.
+3. Add `http://127.0.0.1:8888/callback` as a Redirect URI. Just copy and paste this URL without making any changes.
 
 That's it! You created a Spotify application. This will let tunesynctool connect to your Spotify account.
 
