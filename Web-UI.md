@@ -3,4 +3,4 @@
 
 # About the tunesynctool web UI
 
-Comming soon...
+The tunesynctool web UI serves as a web client for the web API, an abstraction of the tunesynctool package. The UI facilitates the management of playlists from a centralized location, enabling effortless configuration of streaming services, execution of sync and transfer tasks, and more. It even supports multiple users.
