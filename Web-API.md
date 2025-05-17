@@ -9,6 +9,10 @@ The primary goal of the API is to wrap the tunesynctool Python package and simpl
 
 # Running the API
 
+> [!NOTE]
+> - Currently you have to provide valid credentials for all supported providers via environmental variables. In the future this won't be necessary.
+> - If your Subsonic instance is available under a sub-path (e.g. "http://hostname/navidrome"), you will run into issues. This is a known issue and will be fixed before the API will be considered stable.
+
 ## For production use
 
 For production use, a proper Dockerfile and docker-compose.yml file will be added later. For now, follow the development steps but omit the `--reload` option from the run command.
