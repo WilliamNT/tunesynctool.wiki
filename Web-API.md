@@ -1,5 +1,6 @@
 > [!IMPORTANT]
-> Information on this page may be inaccurate or change in the future while the web API is under early development.
+> - Information on this page may be inaccurate or change in the future while the web API is under early development.
+> - This is NOT something you can use today!
 
 # About the tunesynctool web API
   
