@@ -48,6 +48,10 @@ How to obtain: https://developer.spotify.com/documentation/web-api/concepts/apps
 
 How to obtain: https://developers.google.com/identity/protocols/oauth2/web-server#enable-apis
 
+### Deezer
+
+Deezer support is experimental at the moment and does not require any manual configuration from the user.
+
 ---
 
 # Configuring the Python package and CLI
