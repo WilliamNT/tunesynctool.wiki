@@ -4,6 +4,7 @@ Feel free to contribute to tunesynctool. Always test your code thoroughly manual
 Contributors will be credited on this page.
 
 - @Kyrluckechuck
+- @botbikamordehai2-sketch
 
 ---
 
