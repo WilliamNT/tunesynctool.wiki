@@ -66,7 +66,8 @@ What you will need:
 ---
 
 # YouTube Music
-For our YouTube Music support, we use the [ytmusicapi](https://github.com/sigma67/ytmusicapi) package.
+
+For our YouTube Music support, in the core package we use the [ytmusicapi](https://github.com/sigma67/ytmusicapi) package. In the webui we use a hybrid solution (custom solution + ytmusicapi).
 
 |Write operations|Read operations|
 |--|--|
